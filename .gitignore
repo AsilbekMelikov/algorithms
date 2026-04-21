@@ -1,0 +1,30 @@
+
+
+
+media
+private-key.json
+encoded_file.txt
+private_media
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+*.env
+
+# Ignore IDE/Editor files
+.vscode/
+.idea/
+
+# Temporarily, these are in .gitignore
+static
+staticfiles
+dump.rdb
+8-january
